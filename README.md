@@ -459,7 +459,7 @@ PUT, ошибки 422 и 404, удаление) и печатает каждый
 ### Шаг 1. Скачать проект
 
 ```bash
-git clone https://github.com/mythyskaiser/notes-api.git
+git clone https://github.com/vital0046-dotcom/notes-api.git
 ```
 
 ```bash
